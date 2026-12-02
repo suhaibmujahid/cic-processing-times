@@ -1,19 +1,19 @@
 {
 "default-update": {
-"lastupdated": "November 25, 2026"
+"lastupdated": "December 2, 2026"
 },
 
 "visitor_inside_canada": {
-"visitor_inside_canada": "12 days"
+"visitor_inside_canada": "13 days"
 },
 
 "visitor_extension": {
-"visitor_extension": "280 days"
+"visitor_extension": "262 days"
 },
 
 
 "study_extension": {
-"study_extension": "52 days"
+"study_extension": "53 days"
 },
 
 "work_extension": {
@@ -42,15 +42,15 @@
 },
 
 "pr_card": {
-"new_pr": "33 days",
+"new_pr": "35 days",
 "existing_pr": "50 days"
 },
 
 "rep_documents": {
-"vos": "20 weeks",
-"replacement": "11 weeks",
-"amend_imm": "16 weeks",
-"amend_tr": "11 weeks"
+"vos": "28 weeks",
+"replacement": "12 weeks",
+"amend_imm": "19 weeks",
+"amend_tr": "14 weeks"
 },
 
 "sawp": {
